@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>約数計算機</title>
+    <style>
+        div{
+            font-size:1.5rem;
+        }
+        .span{
+            font-size:1rem;
+        }
+        h1{
+            font-size:2rem;
+        }
+        input{
+            padding:0.5rem;
+            border-radius: 0.5rem;
+            border:3px solid grey;
+            outline:none;
+            transition: all 0.1s 0s ease;
+        }
+        input:focus{
+            border:3px solid white;
+            outline:3px solid dodgerblue;
+            transition: all 0.1s 0s ease;
+        }
+        p{
+            border-bottom: 3px solid grey;
+        }
+        .blue{
+            color:blue;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>約数計算機</h1>
+    <input type="number" id="num"><span class="span">の約数</span>
+    <button id="b">計算</button>
+    <br>
+    <div id="bd1"></div>
+    <p></p>
+    <div id="builddiv2"></div>
+    <script src="keisan.js"></script>
+</body>
+</html>
